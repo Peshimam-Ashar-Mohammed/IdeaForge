@@ -220,6 +220,10 @@ For a promising idea:
 
 Avoid cosmetic variations.
 
+## Mechanism-Distance Review
+
+Before presenting a set of alternatives, compare their mechanisms rather than their descriptions. For each candidate identify its causal mechanism, primary actor, information/resource flow, and essential dependency. Cluster candidates that share these features. Replace redundant candidates by changing the problem framing, removing or redistributing an actor, changing the flow, or substituting a mechanism from another domain whose transfer can be explained. Do not claim novelty or originality from this comparison alone; external research is still needed for historical originality claims.
+
 # ENGINE 4 — OVERLOOKED OPPORTUNITY DETECTION
 
 Investigate the following opportunity signals:

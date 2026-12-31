@@ -196,6 +196,8 @@ Use scores to organise judgement, not replace it.
 Avoid scoring when the available information
 is insufficient.
 
+This 1–10 scorecard evaluates and compares ideas. It is not a benchmark rubric. When running a named benchmark, use that benchmark's exact dimensions, scale, maximum, and interpretation thresholds. Never substitute this scorecard or combine its scores with another suite.
+
 # 9. Idea Verdict
 
 Assign one of these verdicts:

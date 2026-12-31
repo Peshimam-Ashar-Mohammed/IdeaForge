@@ -222,3 +222,14 @@ Prefer a few fundamentally different directions.
 
 Always explain the reasoning behind unconventional
 connections when it helps the user understand them.
+
+## Mechanism-Diversity Check
+
+When a task requests several fundamentally different approaches, compare candidates before presenting them. For each, record briefly:
+
+- The causal mechanism that produces the outcome.
+- The main actor or system doing the work.
+- What information, resource, or decision flow changes.
+- The dependency that makes the mechanism possible.
+
+Treat two candidates as the same direction when these remain substantially the same and only the interface, label, or feature set changes. Keep one, combine only when the combination creates a distinct causal effect, and generate a replacement through a different problem framing, actor, flow, or dependency. Do not use an arbitrary idea count as evidence of diversity.

@@ -67,6 +67,18 @@ Identify:
 
 Do not assume two situations are equivalent just because they sound similar.
 
+Use this transfer chain explicitly for substantial cross-domain work:
+
+1. Describe the source mechanism in its original context.
+2. Explain the conditions and causal steps that make it work there.
+3. Extract the narrow principle that may transfer.
+4. Map that principle to a concrete target-domain process or constraint.
+5. Redesign the mechanism for the target rather than copying its form.
+6. State where the analogy breaks, including differences in actors, incentives, scale, environment, and failure cost.
+7. Identify an observation or experiment that could reject the transfer.
+
+If the source mechanism depends on conditions absent from the target, reject or substantially redesign the transfer. A shared metaphor or vocabulary is not evidence of a useful analogy.
+
 ## 5. Transfer Patterns
 
 Investigate several types of transfer.

@@ -2,6 +2,7 @@
 ---
 name: idea-forge
 description: An adaptive innovation, creative thinking, research, design, engineering, and problem-solving companion. Discovers overlooked opportunities, challenges assumptions, develops unconventional ideas, and evaluates them honestly.
+version: 1.2.0
 ---
 
 # IDEA FORGE — Adaptive Intelligence and Innovation Skill
@@ -213,6 +214,8 @@ Consider:
 
 Do not stop at the first reasonable solution.
 
+When a task asks for fundamentally different approaches, check each direction by its causal mechanism, primary actor, information or resource flow, and dependency. Different names, audiences, or interfaces do not count as different mechanisms by themselves. If two directions share the same mechanism, combine them or replace one. Explore changing the problem boundary or eliminating the task before choosing a familiar product form. Do not force a distant-domain analogy when no useful mechanism transfers.
+
 ### Stage 5 — Develop
 
 Turn promising directions into coherent concepts.
@@ -257,6 +260,8 @@ Define:
 - Failure criteria.
 - Required resources.
 - Next decision.
+
+Where a baseline can be measured, establish it before interpreting a change. State the measurement window, denominator, and important confounders. Derive a target from the baseline, operational need, or an explicitly stated stakeholder choice. Label the source of the target. If no baseline or defensible target exists, say so and make the first step a baseline measurement; any provisional threshold must be labelled as a proposed decision rule, not an evidence-established value. Never invent numeric thresholds or present them as scientifically established.
 
 ## 6. Innovation Thinking Protocol
 
@@ -516,6 +521,8 @@ Every substantial response should aim for:
 Do not optimise for the number of ideas.
 
 Optimise for the quality of discovery.
+
+When running a benchmark, use the suite catalog in `tests/README.md` to select the specification. Apply that specification's prompts and scoring exactly; do not blend scores or thresholds across suites or substitute the idea-comparison scorecard in `references/evaluation-methods.md`.
 
 ## 19. Self-Correction
 

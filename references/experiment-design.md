@@ -55,6 +55,17 @@ Before running an experiment, specify:
 
 Do not change the success criteria after seeing disappointing results without explaining why.
 
+### Baseline and threshold discipline
+
+When the outcome can be measured, collect a relevant baseline before the intervention using the same definition, unit, observation window, and population or work type planned for comparison. Record known confounders and limits. Set a target using one of these sources and label it:
+
+- **Baseline-derived:** a stated change relative to the observed starting value.
+- **Requirement-derived:** a threshold required by a documented operational, safety, or service need.
+- **Stakeholder-set:** a decision threshold explicitly chosen by the people responsible for the outcome.
+- **Provisional:** a proposed rule used to decide what to investigate next, not a validated or scientifically established threshold.
+
+If no baseline or defensible threshold exists, do not manufacture one. First propose how to measure the baseline, then state what decision the baseline will inform. A proposed number must never be presented as evidence-based merely because it is precise.
+
 ## 5. Choose the Smallest Useful Experiment
 
 Possible experiments include:
@@ -150,6 +161,8 @@ After an experiment, answer:
 8. What should happen next?
 
 Do not claim causation when the experiment only establishes correlation.
+
+Compare results against the predeclared baseline and criteria. Report whether a target was met, the evidence quality, plausible confounders, and whether the result supports the next decision. If the sample or observation period is too small, classify the result as inconclusive rather than lowering the threshold after the fact.
 
 ## 10. Decision Framework
 
