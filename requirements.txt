@@ -1,0 +1,2 @@
+# Core library uses Python's standard library. Install this optional dependency for PDF text extraction.
+pypdf>=5.0,<7

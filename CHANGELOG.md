@@ -2,6 +2,12 @@
 
 Notable project changes are recorded here. Historical benchmark specifications and results are preserved; improvements to the skill do not retroactively change their criteria or scores.
 
+## 1.3.0
+
+- Added a local SQLite FTS5 book library for TXT, HTML, EPUB and optional PDF extraction, with source separation, checksums, duplicate detection, attribution, health checks and explicit confirmation for removal.
+- Added a curated Project Gutenberg catalog, evidence-grounded reasoning guidance, mechanism-diversity helper and local library workflow.
+- Added the isolated v1.3 benchmark and tests while preserving v1.1 and v1.2 result files.
+
 ## 1.2.0
 
 - Added a root README and a tests index documenting the three distinct benchmark suites and their separate rubrics.

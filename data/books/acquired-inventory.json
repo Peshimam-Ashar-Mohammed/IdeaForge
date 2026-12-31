@@ -1,0 +1,100 @@
+[
+  {
+    "book_id": "pg-6435",
+    "title": "The Principles of Scientific Management",
+    "author": "Frederick Winslow Taylor",
+    "publisher": "Harper & Brothers",
+    "publication_year": 1911,
+    "source_url": "https://www.gutenberg.org/cache/epub/6435/pg6435.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. Taylor died 1915; the underlying work is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "engineering",
+      "management",
+      "systems"
+    ],
+    "note": "Historical management text; do not treat its labor assumptions as current evidence.",
+    "acquisition_date": "2026-12-31",
+    "checksum_sha256": "1f504a9abe674ee616f13bf1db66ec25cbb1be0ff5fd9bfe70ab8593aa08a3b2",
+    "size_bytes": 231049,
+    "indexed": true
+  },
+  {
+    "book_id": "pg-16287",
+    "title": "Talks to Teachers on Psychology; and to Students on Some of Life's Ideals",
+    "author": "William James",
+    "publisher": "Henry Holt and Company",
+    "publication_year": 1899,
+    "source_url": "https://www.gutenberg.org/cache/epub/16287/pg16287.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. James died 1910; the underlying work is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "psychology",
+      "education",
+      "cognition"
+    ],
+    "note": "Original work 1899; source transcript may reflect a later reprint.",
+    "acquisition_date": "2026-12-31",
+    "checksum_sha256": "028b3ffd748162cfa99782479263668784e2a8f0805fb1f55175fe23a897d824",
+    "size_bytes": 388217,
+    "indexed": true
+  },
+  {
+    "book_id": "pg-1228",
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin",
+    "publisher": "John Murray",
+    "publication_year": 1859,
+    "source_url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. Darwin died 1882; the underlying work is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "biology",
+      "evolution",
+      "systems"
+    ],
+    "acquisition_date": "2026-12-31",
+    "checksum_sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+    "size_bytes": 970611,
+    "indexed": true
+  },
+  {
+    "book_id": "pg-21076",
+    "title": "The First Six Books of the Elements of Euclid",
+    "author": "Euclid; edited by John Casey",
+    "publisher": "Hodges, Figgis & Co.; Longmans, Green & Co.",
+    "publication_year": 1885,
+    "source_url": "https://www.gutenberg.org/ebooks/21076.epub.noimages",
+    "format": "epub",
+    "license_status": "Project Gutenberg lists public domain in the United States. Casey died 1891; the edition is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "mathematics",
+      "logic",
+      "geometry"
+    ],
+    "acquisition_date": "2026-12-31",
+    "checksum_sha256": "703320302fc1e22e2b0b52a30eb451a1b52ebcda4e7ef7fc9ef05fe7144b7e52",
+    "size_bytes": 338536,
+    "indexed": true
+  },
+  {
+    "book_id": "pg-12655",
+    "title": "The Boy Mechanic, Book 1: 700 Things for Boys to Do",
+    "author": "H. H. Windsor, editor",
+    "publisher": "Popular Mechanics Co.",
+    "publication_year": 1913,
+    "source_url": "https://www.gutenberg.org/cache/epub/12655/pg12655.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. Windsor died 1924; check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "engineering",
+      "invention",
+      "craft"
+    ],
+    "note": "Historical projects may involve hazardous materials; never present as current instructions without modern safety review.",
+    "acquisition_date": "2026-12-31",
+    "checksum_sha256": "78e63335ced1fa63f6164fe6cc145eab26a559501094e2d9ec44574f96e4028a",
+    "size_bytes": 1356810,
+    "indexed": true
+  }
+]

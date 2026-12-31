@@ -1,0 +1,80 @@
+[
+  {
+    "book_id": "pg-6435",
+    "title": "The Principles of Scientific Management",
+    "author": "Frederick Winslow Taylor",
+    "publisher": "Harper & Brothers",
+    "publication_year": 1911,
+    "source_url": "https://www.gutenberg.org/cache/epub/6435/pg6435.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. Taylor died 1915; the underlying work is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "engineering",
+      "management",
+      "systems"
+    ],
+    "note": "Historical management text; do not treat its labor assumptions as current evidence."
+  },
+  {
+    "book_id": "pg-16287",
+    "title": "Talks to Teachers on Psychology; and to Students on Some of Life's Ideals",
+    "author": "William James",
+    "publisher": "Henry Holt and Company",
+    "publication_year": 1899,
+    "source_url": "https://www.gutenberg.org/cache/epub/16287/pg16287.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. James died 1910; the underlying work is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "psychology",
+      "education",
+      "cognition"
+    ],
+    "note": "Original work 1899; source transcript may reflect a later reprint."
+  },
+  {
+    "book_id": "pg-1228",
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin",
+    "publisher": "John Murray",
+    "publication_year": 1859,
+    "source_url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. Darwin died 1882; the underlying work is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "biology",
+      "evolution",
+      "systems"
+    ]
+  },
+  {
+    "book_id": "pg-21076",
+    "title": "The First Six Books of the Elements of Euclid",
+    "author": "Euclid; edited by John Casey",
+    "publisher": "Hodges, Figgis & Co.; Longmans, Green & Co.",
+    "publication_year": 1885,
+    "source_url": "https://www.gutenberg.org/ebooks/21076.epub.noimages",
+    "format": "epub",
+    "license_status": "Project Gutenberg lists public domain in the United States. Casey died 1891; the edition is beyond India's 60-year post-mortem term. Check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "mathematics",
+      "logic",
+      "geometry"
+    ]
+  },
+  {
+    "book_id": "pg-12655",
+    "title": "The Boy Mechanic, Book 1: 700 Things for Boys to Do",
+    "author": "H. H. Windsor, editor",
+    "publisher": "Popular Mechanics Co.",
+    "publication_year": 1913,
+    "source_url": "https://www.gutenberg.org/cache/epub/12655/pg12655.txt",
+    "format": "txt",
+    "license_status": "Project Gutenberg lists public domain in the United States. Windsor died 1924; check other jurisdictions and Project Gutenberg terms.",
+    "subjects": [
+      "engineering",
+      "invention",
+      "craft"
+    ],
+    "note": "Historical projects may involve hazardous materials; never present as current instructions without modern safety review."
+  }
+]
