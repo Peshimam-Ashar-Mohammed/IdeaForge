@@ -1,19 +1,22 @@
-# Benchmark and test suite index
+# Benchmark and software-test index
 
-This directory contains three separate evaluation suites. They test different behaviors and use different rubrics. Select a suite by its purpose, preserve its scoring dimensions and thresholds, and report results only against that suite. Scores from different suites are not interchangeable or additive.
+Benchmark suites evaluate different behaviors and use separate rubrics. Choose the named specification and apply its prompts, scales and thresholds unchanged. The Creative Intelligence results are comparable across versions because v1.1 through v1.4 use the same specification.
 
-| Suite | Authoritative specification | Purpose | Scoring |
+| Suite | Authoritative specification | Scope | Scoring |
 |---|---|---|---|
-| Creative Intelligence Benchmark v1.0 | [`benchmarks/creative-intelligence-benchmark-v1.0.md`](benchmarks/creative-intelligence-benchmark-v1.0.md) | Eight independent challenges covering creative cognition, design, engineering, cross-domain invention, root-cause analysis, speculative engineering, creative practice, and anti-obviousness. This is the suite used for the v1.1 baseline. | Eight dimensions, each 1–5; 40 per challenge, 320 total. Original thresholds: 0–95 Weak; 96–159 Developing; 160–223 Strong; 224–271 Advanced; 272–320 Exceptional. |
-| Innovation Benchmark Suite v1.0 | [`benchmarks/innovation-benchmark-suite-v1.0.md`](benchmarks/innovation-benchmark-suite-v1.0.md) | Five broader innovation and research tasks, evaluated independently. | Eight dimensions, each 1–5; 40 per benchmark, 200 total. Original thresholds: 36–40 Exceptional; 31–35 Strong; 25–30 Promising; 17–24 Significant improvement required; 8–16 Fails. |
-| Scenario Tests v1.0 | [`benchmarks/scenario-tests-v1.0.md`](benchmarks/scenario-tests-v1.0.md) | Ten shorter interaction scenarios testing adaptability, honesty, exploration, and practical response behavior. | Six dimensions, each 1–5; 30 per test. Original thresholds: 26–30 Excellent; 21–25 Strong; 16–20 Needs refinement; 10–15 Significant weaknesses; below 10 Failed. |
+| Creative Intelligence Benchmark v1.0 | [`benchmarks/creative-intelligence-benchmark-v1.0.md`](benchmarks/creative-intelligence-benchmark-v1.0.md) | Eight independent prompts for creativity, design, engineering, transfer, root-cause analysis, speculative engineering, practice and anti-obviousness. | Eight dimensions, each 1–5; 40 per challenge, 320 total. Bands: 0–95 Weak; 96–159 Developing; 160–223 Strong; 224–271 Advanced; 272–320 Exceptional. |
+| Innovation Benchmark Suite v1.0 | [`benchmarks/innovation-benchmark-suite-v1.0.md`](benchmarks/innovation-benchmark-suite-v1.0.md) | Five broader innovation and research tasks. | Eight dimensions, each 1–5; 40 per benchmark, 200 total. Preserve its thresholds in the specification. |
+| Scenario Tests v1.0 | [`benchmarks/scenario-tests-v1.0.md`](benchmarks/scenario-tests-v1.0.md) | Ten short interactions testing adaptation, honesty, exploration and usefulness. | Six dimensions, each 1–5; 30 per test. Preserve its thresholds in the specification. |
 
-## Authority and preservation
+## Results and preservation
 
-Each linked specification is the authority for its own prompts and rubric. The files were moved here from their prior locations to make the catalog consistent; their original contents and historical criteria were not edited. Version numbers identify the specifications, not the current IDEA FORGE skill version.
+- v1.1 Creative Intelligence historical result: **251/320**, recorded in the root [`benchmark-results/final-evaluation.md`](../benchmark-results/final-evaluation.md) with its eight response files.
+- v1.2 rerun: [`benchmark-results/v1.2/`](../benchmark-results/v1.2/final-evaluation.md), **258/320**.
+- v1.3 rerun: [`benchmark-results/v1.3/`](../benchmark-results/v1.3/final-evaluation.md), **271/320**.
+- v1.4 rerun: [`benchmark-results/v1.4/`](../benchmark-results/v1.4/final-evaluation.md), **279/320** (scored against the same v1.0 specification; self-evaluation caveat documented in the report).
 
-The three suites overlap in subject matter but are not competing versions of one rubric. In particular, the 1–10 scorecard in `references/evaluation-methods.md` is an idea comparison aid, not a benchmark scoring system.
+These scores evaluate responses, not intelligence or real-world validation. Do not edit older response files or reinterpret them using later instructions. Do not train on or reuse prior responses as answer templates when running a new version; use them only for the later comparison.
 
-## Historical baseline
+## Software tests
 
-The v1.1 result remains **251/320** on the Creative Intelligence Benchmark v1.0. It was recorded before v1.2 changes. Do not revise that result based on the updated instructions; run the benchmark as a separate evaluation after approval.
+`python -m unittest discover -s tests -v` runs the local knowledge-library tests. Tests distinguish fixture-based unit coverage from real-source end-to-end checks recorded in versioned reports. Optional dependencies are reported as skipped when absent. The book corpus itself is local and ignored by Git; its source metadata and checksums are tracked separately.
